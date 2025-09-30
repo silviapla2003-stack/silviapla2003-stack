@@ -1,16 +1,11 @@
-## Hi there 👋
-
-<!--
-**silviapla2003-stack/silviapla2003-stack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Hello! I'm Silvia Pla 
+### Welcome to my Github profile
+  ## About me
+  - I’m Silvia, a psychologist with an interest in programming and data science
+ ## Education
+ - 🎓 **Bachelor’s Degree in Psychology** – University of Valencia (Spain)  
+- 📚 Currently pursuing a **Master’s in Artificial Intelligence** at **EDEM** 
+- 💻 Currently pursuing a **Master’s in Digital Marketing & WordPress** at **CEI**  
+## Experience
+- 🔬 **Research Internship** – Department of Basic Psychology, University of Valencia  
+   - Experience with **psychometric assessment** using the **Wong and Law Emotional Intelligence Scale (WLEIS)**
